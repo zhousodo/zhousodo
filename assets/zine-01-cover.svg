@@ -4,8 +4,8 @@
     <linearGradient id="skySoft" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.22"/>
       <stop offset="45%" stop-color="#1E3A5F" stop-opacity="0.0"/>
-      <stop offset="75%" stop-color="#0E1114" stop-opacity="0.0"/>
-      <stop offset="100%" stop-color="#0E1114" stop-opacity="0.46"/>
+      <stop offset="66%" stop-color="#0E1114" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#0E1114" stop-opacity="0.64"/>
     </linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="1279" height="609" rx="4" ry="4" fill="#F7F4EE" stroke="#E2DCD0" stroke-width="1"/>
