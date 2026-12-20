@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cameraworkflow.com/">
-    <img src="./assets/cover-print.svg" width="100%" alt="Lenscript 光子方程 — Handy tools for people who take photos seriously." />
+    <img src="./assets/cover-window-35mm.svg" width="100%" alt="Lenscript 光子方程 — Handy tools for people who take photos seriously." />
   </a>
 </p>
 
