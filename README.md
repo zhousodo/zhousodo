@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="https://cameraworkflow.com/"><strong>cameraworkflow.com</strong></a> &nbsp;<sub>Global Photography Studio</sub>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://lutshub.com/"><strong>lutshub.com</strong></a> &nbsp;<sub>Free Film LUTs &amp; Live Preview</sub>
+  &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://lenscript.cn/"><strong>lenscript.cn</strong></a> &nbsp;<sub>光子方程中文摄影主站</sub>
 </p>
 
@@ -14,6 +16,18 @@
   <a href="https://tonedeck.lenscript.cn/">
     <img src="./assets/zine-02-tonedeck.svg" width="100%" alt="01 · ToneDeck — 给数码照片，调出胶卷的温度与呼吸。" />
   </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://lutshub.com/"><strong>LUTsHub</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://lutshub.com/free-luts">10 Free .cube Film LUTs（免登录免费领胶片 LUT）</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://lutshub.com/lut-preview">Live Browser LUT Preview（实时试色预览）</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://tonedeck.lenscript.cn/">ToneDeck 2.0 胶片暗房</a>
+  </sub>
 </p>
 
 <p align="center">
@@ -31,6 +45,12 @@
 <p align="center">
   <sub>
     <a href="https://cameraworkflow.com/">cameraworkflow.com</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://lutshub.com/">lutshub.com</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://lutshub.com/free-luts">10 个免费胶片 LUT</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://tonedeck.lenscript.cn/">ToneDeck 2.0</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://lenscript.cn/">lenscript.cn</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
