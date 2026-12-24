@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://tonedeck.lenscript.cn/">
-    <img src="./assets/zine-02-tonedeck.svg" width="100%" alt="01 · ToneDeck — 给数码照片，调出胶卷的温度与呼吸。" />
+  <a href="https://lutshub.com/">
+    <img src="./assets/zine-02-tonedeck.svg" width="100%" alt="01 · LUTsHub &amp; ToneDeck — 给数码照片，调出胶卷的温度与呼吸。" />
   </a>
 </p>
 
