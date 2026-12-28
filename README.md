@@ -1,20 +1,20 @@
 <p align="center">
   <a href="https://cameraworkflow.com/">
-    <img src="./assets/zine-01-cover.svg" width="100%" alt="Lenscript 光子方程影像志 — 把按下快门那一刻的光，安静留在你自己的相纸上。" />
+    <img src="./assets/zine-01-cover.svg" width="100%" alt="Lenscript CameraWorkflow: Light, kept as you saw it. Local-first film color, EXIF gallery borders, and browser camera tools." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://cameraworkflow.com/"><strong>cameraworkflow.com</strong></a> &nbsp;<sub>Global Photography Studio</sub>
   &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://lutshub.com/"><strong>lutshub.com</strong></a> &nbsp;<sub>Free Film LUTs &amp; Live Preview</sub>
+  <a href="https://lutshub.com/"><strong>lutshub.com</strong></a> &nbsp;<sub>Film LUT Darkroom &amp; Free .cube LUTs</sub>
   &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://lenscript.cn/"><strong>lenscript.cn</strong></a> &nbsp;<sub>光子方程中文摄影主站</sub>
+  <a href="https://cameraworkflow.com/lab/"><strong>Browser Camera Lab</strong></a> &nbsp;<sub>18 Zero-Upload Tools</sub>
 </p>
 
 <p align="center">
-  <a href="https://lutshub.com/">
-    <img src="./assets/zine-02-tonedeck.svg" width="100%" alt="01 · LUTsHub &amp; ToneDeck — 给数码照片，调出胶卷的温度与呼吸。" />
+  <a href="https://lutshub.com/free-luts">
+    <img src="./assets/zine-02-lutshub.svg" width="100%" alt="01 · LUTsHub: Analog film color in your browser. 10 free .cube LUTs with zero login, 182 film looks, one-time buyout $7.99 / $29.99." />
   </a>
 </p>
 
@@ -22,24 +22,54 @@
   <sub>
     <a href="https://lutshub.com/"><strong>LUTsHub</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://lutshub.com/free-luts">10 Free .cube Film LUTs（免登录免费领胶片 LUT）</a>
+    <a href="https://lutshub.com/free-luts">10 Free .cube Film LUTs (No Login)</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://lutshub.com/lut-preview">Live Browser LUT Preview（实时试色预览）</a>
+    <a href="https://lutshub.com/lut-preview">Live Browser LUT Preview</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://tonedeck.lenscript.cn/">ToneDeck 2.0 胶片暗房</a>
+    <a href="https://lutshub.com/pricing">Buy Once: $7.99 / $29.99</a>
   </sub>
 </p>
 
 <p align="center">
-  <a href="https://mark.lenscript.cn/">
-    <img src="./assets/zine-03-focaframe.svg" width="100%" alt="02 · FocaFrame 镜笺 — 喜欢的照片，值得一块干净的画廊白边。" />
+  <a href="https://cameraworkflow.com/products/mark/">
+    <img src="./assets/zine-03-focaframe.svg" width="100%" alt="02 · FocaFrame: 55 cotton-rag museum mats and 35mm / 120 film EXIF borders with Display P3 color and automatic GPS privacy." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://cameraworkflow.com/">
-    <img src="./assets/zine-04-journey.svg" width="100%" alt="03 · Chasing Light — 出门追一场日落，拍几张自然的人像。" />
+  <sub>
+    <a href="https://cameraworkflow.com/products/mark/"><strong>FocaFrame</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/lab/shutter-count/">Shutter Count Reader</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/lab/ai-metadata-remover/">C2PA &amp; AI Metadata Scrubber</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/lab/exif/">EXIF &amp; GPS Privacy Inspector</a>
+  </sub>
+</p>
+
+<p align="center">
+  <a href="https://cameraworkflow.com/products/">
+    <img src="./assets/zine-04-journey.svg" width="100%" alt="03 · Chasing Light: Field companions SolPin, PinWake, Zlens, Zimuth, Zpocket, KataPose, and PopWalk." />
   </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://cameraworkflow.com/products/solpin/">SolPin</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/pinwake/">PinWake</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/zlens/">Zlens</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/zimuth/">Zimuth</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/zpocket/">Zpocket</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/katapose/">KataPose</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://cameraworkflow.com/products/buji/">PopWalk</a>
+  </sub>
 </p>
 
 <p align="center">
@@ -48,16 +78,12 @@
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://lutshub.com/">lutshub.com</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://lutshub.com/free-luts">10 个免费胶片 LUT</a>
+    <a href="https://cameraworkflow.com/lab/">18 Free Browser Tools</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://cameraworkflow.com/lab/">免费摄影小工具（查快门次数 · 照片隐私清理）</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://tonedeck.lenscript.cn/">ToneDeck 2.0</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://lenscript.cn/">lenscript.cn</a>
+    <a href="https://zhousodo.github.io/photography-open-benchmarks/">Open Benchmarks (CC-BY-4.0)</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://apps.apple.com/developer/id6829580332">iOS App Store</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://zhousodo.github.io/">影像导览页</a>
+    <a href="https://zhousodo.github.io/">Studio Portfolio</a>
   </sub>
 </p>
